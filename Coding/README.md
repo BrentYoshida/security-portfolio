@@ -1,4 +1,4 @@
-## Lesson 01 – Intro & Setup (0:00–15:05)
+## Lesson 01 – Intro & Setup 
 - Installed VS Code, C/C++ extension, Code Runner
 - Installed MSYS2 + GCC compiler (UCRT64)
 - Wrote first program: `#include`, `main()`, `printf`, `return 0`
