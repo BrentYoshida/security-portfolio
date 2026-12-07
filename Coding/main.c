@@ -1,5 +1,5 @@
 c
-// Lesson 01: Intro & Setup (Bro Code C course, 0:00–15:05)
+// Lesson 01: Intro & Setup 
 // Topics: VS Code setup, GCC compiler, first program, printf, escape sequences
 
 #include <stdio.h>   // standard input/output library (needed for printf)
